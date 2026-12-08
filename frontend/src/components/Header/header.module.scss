@@ -1,0 +1,29 @@
+@use '@/styles/variables.module';
+@use '@/styles/mixins.module';
+
+.header {
+  width: 100%;
+  height: 80px;
+  background-color: variables.$black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logoWrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  transition: opacity 0.2s ease;
+
+  &:hover {
+    opacity: 0.8;
+  }
+}
+
+.logoIcon {
+  width: 41px;
+  height: 40px;
+  fill: variables.$white;
+}
